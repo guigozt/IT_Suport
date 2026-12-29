@@ -1,0 +1,62 @@
+Formas de interação com o sistema operacional
+
+Usuários podem interagir com o sistema operacional por meio de uma interface de linha de comando (CLI) ou uma interface gráfica do usuário (GUI).
+A GUI permite interações visuais usando mouse e ícones, enquanto a CLI utiliza comandos de texto para executar funções.
+Características da interface gráfica (GUI)
+
+A GUI é comum em computadores, smartphones, caixas eletrônicos e quiosques, facilitando o uso por meio de elementos visuais.
+Diferentes sistemas operacionais possuem GUIs distintas, reconhecíveis pelo design de janelas, menus e ícones.
+Importância do shell e da linha de comando
+
+O shell interpreta comandos de texto e os envia ao sistema operacional para execução, sendo essencial para usuários avançados e suporte técnico.
+Em ambientes Linux, especialmente em suporte remoto, o uso do shell é fundamental, pois muitas vezes não há GUI disponível.
+
+Logs de sistema
+
+Logs são arquivos que registram eventos do sistema, como quando o computador é ligado ou quando um driver é carregado.
+Eles funcionam como um diário do sistema, registrando até mensagens de erro que indicam problemas.
+Desafios na leitura de logs
+
+Os logs podem ser difíceis de navegar porque registram muitos eventos, tornando a análise complexa.
+Com prática e paciência, é possível interpretar os logs para entender o que aconteceu no computador.
+Importância para suporte técnico
+
+Embora os computadores não falem diretamente conosco, os logs "comunicam" o que está errado.
+
+Processo de Boot
+
+O computador é ligado e o BIOS/UEFI inicializa o hardware para garantir que tudo esteja funcionando.
+O BIOS/UEFI executa o POST (Power-On Self-Test), que realiza testes diagnósticos para verificar o funcionamento correto do sistema.
+Seleção do Dispositivo de Boot e Carregamento do Sistema
+
+O BIOS/UEFI verifica os dispositivos conectados na ordem configurada para encontrar um bootloader.
+O bootloader é um programa pequeno que carrega o sistema operacional.
+Carregamento do Sistema Operacional
+
+O kernel do sistema operacional é carregado, controlando o acesso aos recursos do computador.
+Drivers e processos essenciais são iniciados, permitindo a interação do usuário com o sistema.
+
+Processo de Boot e Configuração do BIOS
+
+Ao ligar o computador, o BIOS/UEFI realiza testes diagnósticos e seleciona um dispositivo de boot conforme a ordem configurada.
+A ordem de boot pode ser configurada no BIOS, acessível por teclas específicas durante a inicialização, permitindo escolher o dispositivo que contém o carregador de boot (bootloader).
+Opções de Métodos de Boot Externos
+
+USB, mídia óptica (DVD, CD, Blu-ray) e drives de estado sólido podem ser usados para inicializar o sistema, úteis para recuperação ou uso de sistemas operacionais alternativos.
+Boot pela rede (LAN) e boot baseado na internet são opções avançadas para inicializar sistemas remotamente ou em ambientes corporativos.
+Opções de Boot Internas e Dual Boot
+
+É possível particionar o disco rígido para ter múltiplos sistemas operacionais instalados, permitindo escolher qual sistema iniciar (dual boot).
+
+Dispositivos móveis e seus sistemas operacionais
+
+Dispositivos móveis podem ser de uso geral, como tablets e smartphones, ou especializados, como monitores de fitness e leitores de e-books.
+Sistemas operacionais móveis geralmente derivam de sistemas maiores, como Android (baseado em Linux) e iOS (compartilha componentes com MacOS).
+Otimização para dispositivos móveis
+
+Sistemas móveis são otimizados para economizar energia, removendo recursos e aplicativos desnecessários para prolongar a vida da bateria.
+Eles incorporam suporte para interações específicas, como toque, movimento e voz, exigindo drivers e suporte adicionais.
+Sistemas operacionais para dispositivos especializados
+
+Dispositivos mais especializados usam sistemas operacionais customizados, ainda mais enxutos para funcionar com hardware e bateria mínimos.
+Esses sistemas podem usar chips e periféricos especializados que não são suportados por sistemas operacionais mais gerais.

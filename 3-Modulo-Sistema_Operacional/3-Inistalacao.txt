@@ -1,0 +1,49 @@
+Escolhendo o Sistema Operacional
+
+Verifique se a decisão sobre qual sistema operacional usar já foi tomada pela organização, pois isso depende dos aplicativos e sistemas necessários.
+Considere o software que será executado e a compatibilidade com o hardware, incluindo a arquitetura do processador (32-bit ou 64-bit).
+Processo de Instalação do Sistema Operacional
+
+Muitos computadores já vêm com o sistema operacional pré-instalado, exigindo apenas configurações finais como nome do computador e rede.
+Para instalações do zero, use mídias de instalação como USB ou discos, lembrando que reinstalações pela internet também são possíveis.
+Escalabilidade e Eficiência na Instalação
+
+Para múltiplos computadores, usar uma única mídia de instalação não é eficiente; é importante pensar em métodos escaláveis.
+Para um único computador, um pendrive USB com a imagem do sistema operacional é uma solução prática e comum
+
+Conceito de Máquinas Virtuais
+
+Uma máquina virtual é uma cópia de uma máquina real que permite rodar sistemas operacionais isolados em um mesmo hardware físico.
+Elas utilizam recursos físicos como memória, CPU e armazenamento, mas possibilitam executar múltiplos sistemas operacionais simultaneamente.
+Vantagens das Máquinas Virtuais
+
+Permitem aprender ou usar diferentes sistemas operacionais sem precisar de múltiplos computadores ou partições no disco.
+Facilitam a criação, manutenção e exclusão de ambientes virtuais conforme a necessidade, otimizando recursos.
+
+Instalação do Windows 10
+
+O Windows 10 pode ser instalado a partir de um dispositivo USB contendo o software.
+É necessário configurar a ordem de boot no BIOS ou UEFI para iniciar a partir do USB.
+
+Configuração Inicial
+
+Durante a instalação, o usuário escolhe idioma, fuso horário e teclado, e pode pular a inserção da chave do produto para depois.
+O tipo de instalação pode ser "Custom" para uma instalação limpa, selecionando o disco onde o sistema será instalado.
+Primeira Inicialização e Ambiente do Usuário
+
+Após a instalação, o sistema reinicia e configura atualizações automaticamente.
+O usuário cria uma conta com nome e senha, e pode optar por configurações rápidas (Express).
+A interface principal inclui a área de trabalho, barra de tarefas com informações do sistema e menu para acessar aplicativos, arquivos e configurações.
+
+Instalação do Ubuntu
+
+Ubuntu é uma distribuição popular e gratuita do Linux, disponível para download no site oficial.
+Para instalar, é necessário criar um dispositivo USB bootável usando ferramentas como etcher.io e configurar o computador para iniciar a partir do USB.
+Configuração Inicial e Ambiente Desktop
+
+Durante a instalação, o usuário define nome, nome do computador (hostname) e senha; o hostname identifica o computador em redes.
+Após a instalação, o ambiente gráfico do Ubuntu apresenta uma barra lateral para atalhos, configurações rápidas no canto superior direito e acesso a configurações do sistema.
+Uso do Terminal e Comandos Básicos
+
+O terminal é acessado via aplicativo "Terminal" e mostra o prompt com informações do usuário, hostname e diretório atual.
+Comandos como "echo" exibem texto, e "touch" cria arquivos; o domínio dos comandos do shell é essencial para trabalhar com Linux, mesmo que a interface gráfica seja mais intuitiva.

@@ -1,0 +1,70 @@
+Partes do Sistema Operacional
+
+O kernel é o núcleo que gerencia recursos do hardware, como armazenamento de arquivos, processos, memória e entrada/saída.
+O espaço do usuário inclui programas e interfaces com os quais interagimos diretamente, como editores de texto e players de música.
+Principais Sistemas Operacionais
+
+Windows, desenvolvido pela Microsoft, é o mais comum em computadores pessoais.
+Mac OS, da Apple, é usado principalmente em computadores Apple.
+Linux é um sistema open source, com várias distribuições como Ubuntu e Red Hat, muito usado em infraestrutura de negócios e também no consumidor.
+Funções Essenciais do Kernel
+
+Gerencia arquivos e sistemas de arquivos para organizar dados.
+Controla processos para permitir multitarefa eficiente.
+Otimiza o uso da memória para garantir que os aplicativos funcionem corretamente.
+Gerencia entrada e saída para comunicação com dispositivos externos.
+
+Sistemas de Arquivos
+
+Antes de usar um disco rígido novo, ele precisa ser formatado e configurado para que o sistema operacional possa ler e gravar dados.
+Existem vários tipos de sistemas de arquivos, cada um com características específicas, como suporte a grandes volumes de dados, velocidade e resistência a corrupção.
+Armazenamento de Dados
+
+Os dados dos arquivos são armazenados em blocos no disco rígido, que podem estar espalhados em diferentes partes do disco para otimizar o acesso e o uso do espaço.
+O armazenamento em blocos permite acesso mais rápido e melhor aproveitamento do espaço disponível.
+Metadados dos Arquivos
+
+Os metadados contêm informações sobre o arquivo, como quem o criou, quando foi modificado e quem tem permissão para acessá-lo.
+A extensão do arquivo indica o tipo do arquivo e ajuda o sistema operacional a identificar como ele deve ser tratado.
+
+Processos e Programas
+
+Um processo é um programa em execução, como um navegador ou editor de texto.
+Podemos ter múltiplos processos do mesmo programa rodando simultaneamente, como várias janelas do Chrome.
+Gerenciamento de Recursos
+
+O kernel aloca recursos limitados do computador, como CPU e RAM, para os processos.
+Ele precisa gerenciar esses recursos para permitir a execução de múltiplos programas ao mesmo tempo.
+Escalonamento da CPU
+
+A CPU executa processos um de cada vez, usando fatias de tempo muito curtas chamadas "time slices".
+Essa alternância rápida entre processos cria a ilusão de execução simultânea para o usuário.
+Importância do Gerenciamento
+
+O kernel cria, agenda e termina processos, liberando recursos para novos processos.
+Problemas de desempenho podem ocorrer se um processo monopolizar a CPU ou se houver muitos processos competindo por recursos.
+
+Memória e Processos
+
+Processos precisam de tempo de CPU e espaço na memória para serem executados.
+A memória física (RAM) é limitada em comparação ao espaço disponível no disco rígido.
+Memória Virtual e Paginação
+
+Memória virtual combina espaço do disco rígido e RAM para simular mais memória disponível.
+Programas são divididos em páginas que são armazenadas na memória virtual e carregadas na RAM conforme necessário.
+Uso Prático e Swap
+
+Carregar todo o programa na RAM pode ser ineficiente, especialmente para aplicações grandes.
+Espaço no disco reservado para memória virtual é chamado de swap, e o kernel gerencia a troca entre RAM e swap.
+
+Gerenciamento de Dispositivos I/O
+
+O kernel gerencia dispositivos de entrada e saída como monitores, teclados, mouses, discos rígidos, alto-falantes, webcams e adaptadores de rede.
+Ele carrega drivers para reconhecer e se comunicar com esses dispositivos, além de gerenciar a transferência de dados entre eles.
+Comunicação e Eficiência
+
+O kernel também gerencia a comunicação entre os dispositivos, buscando o método mais eficiente para transferência de dados.
+Ele tenta garantir que os dados não apresentem erros durante o processo.
+Importância do Diagnóstico em Suporte Técnico
+
+Problemas de lentidão geralmente estão relacionados à falta de recursos de hardware, como RAM insuficiente, CPU limitada ou excesso de dados de entrada/saída.
